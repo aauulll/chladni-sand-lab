@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teori · Chladni Sand Lab</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/common.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html"><img src="favicon.svg" alt="" width="24" height="24">Chladni Sand Lab</a>
+    <nav aria-label="Halaman">
+      <a href="index.html">Lab</a>
+      <a href="galeri.html">Galeri</a>
+      <a href="teori.html" aria-current="page">Teori</a>
+    </nav>
+    <button type="button" id="theme" class="btn">Tema</button>
+  </header>
+
+  <main class="page prose">
+    <h1>Mengapa pasir membentuk garis?</h1>
+    <p>Pada akhir abad ke-18, Ernst Chladni menggesek tepi pelat berpasir dengan busur biola. Pelat bergetar, dan pasir berkumpul membentuk pola teratur.</p>
+
+    <h2>Simpul dan perut</h2>
+    <p>Saat pelat beresonansi, terbentuk gelombang berdiri. Di bagian <strong>perut</strong> pelat bergerak paling kuat sehingga pasir terlempar. Di <strong>garis simpul</strong> pelat hampir diam, sehingga pasir tertinggal di sana.</p>
+
+    <h2>Persamaan yang dipakai</h2>
+    <p class="equation">u(x, y) = cos(mπx)·cos(nπy) ± cos(nπx)·cos(mπy)</p>
+    <p>Koordinat x dan y bernilai 0 sampai 1. Garis simpul adalah himpunan titik dengan u = 0. Angka m dan n menentukan kerapatan pola.</p>
+
+    <h2>Gerak butir pasir</h2>
+    <p>Setiap butir melompat acak sebanding dengan |u|, lalu sedikit digeser menuju garis simpul agar pola cepat terbentuk.</p>
+
+    <h2>Batasan model</h2>
+    <p>Ini pendekatan visual yang umum dipakai, bukan solusi pelat bertepi bebas yang sebenarnya (teori Kirchhoff–Love). Angka m² + n² hanya menunjukkan urutan kasar frekuensi, bukan nilai dalam hertz.</p>
+  </main>
+</body>
+</html>

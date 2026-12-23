@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chladni Sand Lab</title>
+  <meta name="description" content="Simulasi pola pasir Chladni di pelat persegi.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/common.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html"><img src="favicon.svg" alt="" width="24" height="24">Chladni Sand Lab</a>
+    <nav aria-label="Halaman">
+      <a href="index.html" aria-current="page">Lab</a>
+      <a href="galeri.html">Galeri</a>
+      <a href="teori.html">Teori</a>
+    </nav>
+    <button type="button" id="theme" class="btn">Tema</button>
+  </header>
+
+  <main class="lab">
+    <section class="stage">
+      <canvas id="plate" width="720" height="720" role="img" aria-label="Pelat Chladni"></canvas>
+      <p class="readout"><span id="formula"></span><span id="status" role="status"></span></p>
+      <noscript><p>Simulasi ini memerlukan JavaScript.</p></noscript>
+    </section>
+
+    <aside class="panel" aria-label="Panel kontrol">
+      <fieldset>
+        <legend>Mode getar</legend>
+        <label for="m">m <output id="mOut" for="m"></output></label>
+        <input type="range" id="m" min="1" max="12" step="1">
+        <label for="n">n <output id="nOut" for="n"></output></label>
+        <input type="range" id="n" min="1" max="12" step="1">
+        <div class="segmented" role="group" aria-label="Tanda superposisi">
+          <button type="button" data-sign="-1">Selisih (−)</button>
+          <button type="button" data-sign="1">Jumlah (+)</button>
+        </div>
+        <p class="hint" id="signHint" hidden>Jika m = n, selisihnya nol, jadi dipakai jumlah.</p>
+        <p class="hint">Frekuensi relatif (m² + n²): <output id="freq"></output></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preset</legend>
+        <div class="presets" id="presets"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Pasir</legend>
+        <label for="count">Jumlah butir <output id="countOut" for="count"></output></label>
+        <input type="range" id="count" min="2000" max="20000" step="1000">
+        <label for="power">Kekuatan getar <output id="powerOut" for="power"></output></label>
+        <input type="range" id="power" min="20" max="200" step="10">
+      </fieldset>
+
+      <div class="actions">
+        <button type="button" class="btn" id="scatter">Tabur Ulang</button>
+        <button type="button" class="btn primary" id="toggle">Jeda</button>
+        <button type="button" class="btn wide" id="download">Unduh PNG</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/chladni.js"></script>
+  <script src="js/lab.js"></script>
+</body>
+</html>
